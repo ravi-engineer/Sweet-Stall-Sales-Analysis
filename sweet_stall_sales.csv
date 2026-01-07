@@ -1,0 +1,26 @@
+order_id,date,product_id,product_name,category,qty,price,discount,total,customer_id,payment_type,store_id,city
+1001,2025-01-01,P001,Laddu,Sweets,10,15,0.1,135.0,C001,Cash,S01,Chennai
+1002,2025-01-01,P002,Jalebi,Sweets,5,20,0.0,100.0,C002,Card,S01,Chennai
+1003,2025-01-02,P003,Rasgulla,Sweets,8,25,0.05,190.0,C003,UPI,S01,Chennai
+1004,2025-01-02,P004,Samosa,Snacks,12,10,0.0,120.0,C004,Cash,S02,Madurai
+1005,2025-01-03,P005,Kachori,Snacks,6,12,0.0,72.0,C005,Card,S02,Madurai
+1006,2025-01-03,P006,Kaju Katli,Sweets,4,50,0.1,180.0,C006,UPI,S01,Chennai
+1007,2025-01-04,P007,Peda,Sweets,15,8,0.0,120.0,C007,Cash,S01,Chennai
+1008,2025-01-04,P008,Chips,Snacks,10,15,0.0,150.0,C008,Card,S02,Madurai
+1009,2025-01-05,P009,Burfi,Sweets,7,30,0.05,199.5,C009,UPI,S01,Chennai
+1010,2025-01-05,P010,Mysore Pak,Sweets,6,40,0.0,240.0,C010,Cash,S03,Coimbatore
+1011,2025-01-06,P011,Mixture,Snacks,8,18,0.0,144.0,C011,Card,S03,Coimbatore
+1012,2025-01-06,P012,Halwa,Sweets,9,22,0.0,198.0,C012,UPI,S01,Chennai
+1013,2025-01-07,P013,Chikki,Snacks,5,25,0.1,112.5,C013,Cash,S02,Madurai
+1014,2025-01-07,P014,Besan Laddu,Sweets,10,12,0.0,120.0,C014,Card,S01,Chennai
+1015,2025-01-08,P015,Jeera Biscuit,Snacks,20,5,0.0,100.0,C015,UPI,S03,Coimbatore
+1016,2025-01-08,P016,Soan Papdi,Sweets,6,28,0.0,168.0,C016,Cash,S01,Chennai
+1017,2025-01-09,P017,Puri,Snacks,10,8,0.05,76.0,C017,Card,S02,Madurai
+1018,2025-01-09,P018,Jamun,Sweets,12,18,0.0,216.0,C018,UPI,S01,Chennai
+1019,2025-01-10,P019,Bhel,Snacks,15,10,0.0,150.0,C019,Cash,S03,Coimbatore
+1020,2025-01-10,P020,Gulab Jamun,Sweets,10,25,0.1,225.0,C020,Card,S01,Chennai
+1021,2025-01-11,P021,Pakora,Snacks,9,15,0.0,135.0,C021,UPI,S02,Madurai
+1022,2025-01-11,P022,Kalakand,Sweets,8,35,0.0,280.0,C022,Cash,S03,Coimbatore
+1023,2025-01-12,P023,Dhokla,Snacks,6,20,0.0,120.0,C023,Card,S02,Madurai
+1024,2025-01-12,P024,Moti Choor Laddu,Sweets,5,40,0.05,190.0,C024,UPI,S01,Chennai
+1025,2025-01-13,P025,Namak Para,Snacks,12,10,0.0,120.0,C025,Cash,S03,Coimbatore
